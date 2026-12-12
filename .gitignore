@@ -1,0 +1,12 @@
+# real flags live ONLY on the mentor's laptop
+flags.local.json
+*.local.json
+verify_prs.py
+
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.env
+node_modules/
+*.swp
