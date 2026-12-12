@@ -1,9 +1,6 @@
-challenge: 03
-flag_hash: <64 hex characters from: echo -n 'H4CK3R{...}:username' | sha256sum>
-ai_used: no
+task: 03
+answer_code: PASTE-YOUR-CODE-HERE
 
-## How I solved it (own words, 3-8 lines)
+## How I solved it (in my own words)
 
-## Dead ends (what I tried that didn't work)
-
-## What I learned
+## What didn't work at first

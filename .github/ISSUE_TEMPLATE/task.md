@@ -1,20 +1,18 @@
 ---
-name: Task / challenge (mentor)
+name: Task (mentor)
 about: New task for contributors
 title: "[ID | PTS pts | TYPE] Title"
 labels: ""
 assignees: ""
 ---
 
-## What you will learn
+## What you'll learn
 
-## Steps
+## What to do
 1.
 
 ## Done when
 
 ## How to submit
-Use `CONTRIBUTORS/_TEMPLATE/challenge.md`. Flag = sha256 of `flag:username` - never the flag.
-First line of the PR: `Issue: #<number>`. Read AI_POLICY.md and RULES_AND_SAFETY.md.
-
-## Helpful links
+Add `CONTRIBUTORS/<your-username>/<task-id>.md` (copy `CONTRIBUTORS/_TEMPLATE/challenge.md`).
+Use your answer code, never the flag. First line of the PR: `Issue: #<number>`.

@@ -1,13 +1,13 @@
 Issue: #
-<!-- Keep the line above as the FIRST line and add the GitHub issue number after # -->
+<!-- Put the issue number after the #. Keep this as the FIRST line. -->
 
-## What I did (own words)
+## What I did
 
 ## Checklist
-- [ ] I changed only the files the issue asks for (challenges: only `CONTRIBUTORS/<my-username>/`)
-- [ ] No plain flag anywhere - only `flag_hash`
-- [ ] My screenshot below shows my own terminal / my username
-- [ ] I read AI_POLICY.md. AI used: no / yes - for: ...
+- [ ] I only added files in my own folder (`CONTRIBUTORS/my-username/`)
+- [ ] I did NOT write the flag anywhere - only my answer code
+- [ ] I added a screenshot of my terminal below
+- [ ] I read RULES.md. I used AI: no / yes, for:
 
 ## Screenshot
-<!-- drag and drop it here -->
+<!-- drag your screenshot here -->

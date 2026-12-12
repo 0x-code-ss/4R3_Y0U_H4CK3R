@@ -1,5 +1,5 @@
 Name:
-Hacker alias:
-Why I want to learn security (one sentence):
+Hacker name:
+Why I want to learn hacking (one line):
 
-I have read RULES_AND_SAFETY.md and AI_POLICY.md and I agree to them.
+I have read RULES.md and I agree to follow it.

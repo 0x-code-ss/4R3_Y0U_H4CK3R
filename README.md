@@ -1,27 +1,31 @@
-# 4R3_Y0U_H4CK3R?
+# 4R3_Y0U_H4CK3R? 🏴‍☠️
 
-> The comeback of Learn_To_Hack. Learn it. Break it (legally). Teach it back.
+**Learn hacking from zero - the legal way.**
+Made by the GeekHaven CyberSec Wing for **OpenCode '26** (13 Dec 2026 - 17 Jan 2027).
+This is the comeback of last year's [Learn_To_Hack](https://github.com/opencodeiiita/Learn_To_Hack).
 
-A beginner-friendly, hands-on cybersecurity handbook by the **GeekHaven CyberSec Wing**
-for **OpenCode '26** (13 Dec 2026 - 17 Jan 2027): one domain a week, real challenges, real tools.
+No experience needed. If you can copy-paste a command, you can start.
 
-**Flag format:** `H4CK3R{...}`  -  **never commit a flag**, submit its hash (see CONTRIBUTING.md).
+## 🚀 How to start
+1. Read [RULES.md](RULES.md) (2 minutes)
+2. Do task **01** - add yourself to the crew
+3. Do task **02** - set up Linux
+4. Pick any challenge from the [Issues](../../issues) tab and have fun!
 
-## Start here
-1. Read [RULES_AND_SAFETY.md](RULES_AND_SAFETY.md) and [AI_POLICY.md](AI_POLICY.md)
-2. Do issue **01** (join the crew) and **02** (set up your lab)
-3. Pick any open-for-all challenge - [CONTRIBUTING.md](CONTRIBUTING.md) shows how to submit
+New tasks come out **every Sunday at 10:00 IST**.
 
-## Domains
-| Week | Folder | Topic |
-|------|--------|-------|
-| 1 | `01_LINUX` | Linux & the terminal |
-| 2 | `02_NETWORKING`, `03_CRYPTO` | Networking, cryptography |
-| 3 | `04_WEB`, `05_OSINT` | Web exploitation, OSINT |
-| 4 | `06_FORENSICS`, `07_REVERSING`, `08_PWN` | Forensics & stego, reversing, binary exploitation |
-| Finale | `09_FINALE` | The final boss |
+## 🗺️ What you'll learn
+| Week | Topic |
+|------|-------|
+| 1 | Linux and the terminal |
+| 2 | Networking and crypto (secret codes) |
+| 3 | Websites and OSINT (detective work) |
+| 4 | Forensics, hidden messages, and a peek inside programs |
+| Finale | The final boss 👾 |
 
-New issues drop every **Sunday and Wednesday at 10:00 IST**.
+## 🚩 Flags
+Every challenge hides a **flag** like `H4CK3R{s0m3th1ng}`.
+Never post a flag anywhere - you send an **answer code** instead ([see how](CONTRIBUTING.md)).
 
-## Credits
-Built on [Learn_To_Hack](https://github.com/opencodeiiita/Learn_To_Hack) (OpenCode '25), maintained by our seniors.
+## 🙏 Credits
+Built on Learn_To_Hack by our seniors.
