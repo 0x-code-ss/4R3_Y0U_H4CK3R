@@ -1,0 +1,91 @@
+Issue: #114
+Task Number : 6 - searching ports via Nmap
+
+What didn't work at first:- While scanning scanme.nmap.org everything showed filtered and the latency was only 5 ms which is not possible since the server for this site is in US thus latency of 200-300 ms is expected this implies that my WiFi is interfering .
+
+In a computer or server there is an address called IP address and there are ports associated with them which are related files and programmes in each of them . When ever we type a url it converts to IP address via DNS- Domain Naming System ; this means access a computer , the port gives what tyoe of file we require , the port given requests the server to give that file behind that port and display it.
+
+Scan Cmd:--
+1.To scan my own computer: 'nmap localhost'
+2.To scan scanme.nmap.org: 'nmap -sV -Pn scanme.nmap.org' - a site designed legally to be scanned
+3.To open port 8000 on my computer : 'python3 -m http.server 8000' - usually port 8000 is used by developers to test a web server 
+4.To scan port 8000 opened in my computer : 'nmap -sV -p 1-10000 127.0.0.1'
+
+Write up:--
+
+1. In 'nmap -sV -p 1-10000 127.0.0.1' Why this address?
+=>This address 127.0.0.1 is loopback address ; the address that means this computer or this device only , the data does not go anywhere and stays in the device so the proxy or firewall which block scanning ports do not know about it since data never left the system thus is scannable by this same device
+
+What nmap does?
+=> It basically goes to every port at a address and checks if anything is accessible ; by default it scans only top 1000 most popular ports
+hackers use Nmap to find vulnerabilities left in servers or sites , such as any port left open having sensitive data , which they might get access to .
+
+2. What open , closed and filtered mean in Nmap o/p?
+whenever we use Nmap we usually get 3 results :-
+=> Open : this is when Nmap scans a port and get a answer from the program in that port , basically means the door is open and you can access it
+
+=> Closed : This means the port is closed , ie , it is there but nothing is beside it.
+
+=> Fileterd : Usually means filtered by a proxy or firewall that act as a guard for the port to prevent attacks by hackers 
+
+these firewalls are what used to prevent dangerous attacks from hackers which scan a computer.
+
+
+## *Output from the terminal and what it means*
+1.'python3 -m http.server 8000' - opens a port 8000 in your computer which share file in this folder as a website , uses a python tool to perform this 
+
+2.'nmap -sV -p 1-10000 127.0.0.1' - scanning using nmap 
+here 127.0.0.1 is the loopback address or the localhost which is this computer only. '-sV' used to find the program behind the port if any port opens ; then -p 1-10000 gives Nmap instructions to scan ports from 1 to 10000 in address 127.0.0.1 .
+
+3.output:-
+"Starting Nmap 7.98 ( https://nmap.org ) at 2026-12-20 15:16 +0000
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00017s latency).
+Not shown: 9999 closed tcp ports (conn-refused)
+PORT     STATE SERVICE VERSION
+8000/tcp open  http    SimpleHTTPServer 0.6 (Python 3.14.4)"
+
+Host is up (0.00017s latency) - the 0.00017s latency gives the time it required to send and receive the scan outputs 
+
+Not shown: 9999 closed tcp ports (conn-refused) - out of 10000 ports to be scanned 9999 gave the output as closed ports meaning  the port is closed and the Nmap did not get anything worth showing
+
+In case of scanning scanme.nmap.org we got :-
+Not shown: 999 filtered tcp ports (no-response)
+here filtered means filtered by a firewall or proxy
+
+
+PORT     STATE SERVICE VERSION
+8000/tcp open  http    SimpleHTTPServer 0.6 (Python 3.14.4)"
+This is where the Nmap found something woth showing ;
+it scanned and found port 8000 open (which was open via python tool in this computer). the STATE its in is open means the program behind it is visible . SERVICE gives the domain it uses http or https ; VERSION gives info about what software and its version is behind that port it states SimpleHTTPServer 0.6 (Python 3.14.4) which we opened via the earlier cmd.(Correction done)
+
+## Why you should never scan any computer, website or college network without written permission:-
+
+Scanning is illegal , it means you are going through the server or computer of someone else which might contain sensitive data or records . The device you are scanning may not know if you are just learning or a hacker so they you might get in legal trouble if you do that without legal permission
+if scanning a network breaks anything it might cause damage to other person so scanning should never be done without written agreement 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
