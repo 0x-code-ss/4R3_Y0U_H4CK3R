@@ -57,7 +57,7 @@ here filtered means filtered by a firewall or proxy
 PORT     STATE SERVICE VERSION
 8000/tcp open  http    SimpleHTTPServer 0.6 (Python 3.14.4)"
 This is where the Nmap found something woth showing ;
-it scanned and found port 8000 open (which was open via python tool in this computer). the STATE its in is open means the program behind it is visible . SERVICE gives the domain it uses http or https ; VERSION gives us what type of file is behind that port (-sV) it states SimpleHTTPServer 0.6 (Python 3.14.4) which we opened via the earlier cmd.
+it scanned and found port 8000 open (which was open via python tool in this computer). the STATE its in is open means the program behind it is visible . SERVICE gives the domain it uses http or https ; VERSION gives info about what software and its version is behind that port it states SimpleHTTPServer 0.6 (Python 3.14.4) which we opened via the earlier cmd.(Correction done)
 
 ## Why you should never scan any computer, website or college network without written permission:-
 
