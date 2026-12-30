@@ -7,7 +7,7 @@
 * The model of TCP/IP is used for the whole process of data transferring over internet which include several layers . On the surface you can see it as large data broken into smaller chunks and then send over to the receiver end . Though breaking data into these smaller chunks and sending it involves many processes . This chunk of data is called packet
 
 
-\## Networking Overview Diagram
+## Networking Overview Diagram
 
 
 
