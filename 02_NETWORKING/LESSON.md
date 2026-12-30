@@ -8,7 +8,7 @@
  
 ## Networking Overview Diagram
  
-![Client to server communication flow](./images/networking-diag.png)
+![Client to server communication flow](02_NETWORKING/images/networking-diag.png)
  
 > When you type [https://example.com](https://example.com), your computer first asks a DNS server for the website's real IP address, then sends the traffic through your router and the internet to reach that server. Before asking for the page, your device and the server shake hands (TCP 3-way handshake) and lock the connection with encryption (TLS 1.3) so nobody can spy on it. Once it's secure, your browser sends an HTTP request, gets back a 200 OK response with the site's files, and displays the webpage on your screen.
  
@@ -287,7 +287,7 @@ Once you pick a network interface (such as Wi-Fi, Ethernet, or loopback) and sta
  
 In practice, display filters (`dns`, `http`, `tls`, `tcp.port == 443`) cut through background noise, and features like **Follow Stream** (e.g., Follow HTTP/TCP Stream) let you reconstruct full conversations when investigating requests or troubleshooting failures.
  
-![Wireshark capture](./images/wireshark-capture.png)
+![Wireshark capture](02_NETWORKING/images/wireshark-capture.png)
  
 - **Filter used:** `dns`
 - **Key takeaway:** Captured `194` DNS packets on Wi-Fi (`0%` dropped), showing `192.168.1.104` querying `192.168.1.1` over UDP/53 (e.g., source port `57455` on packet 99) and receiving `HTTPS`, `CNAME`, and `A` responses such as `216.239.32.3` and `142.250.193.131`.
