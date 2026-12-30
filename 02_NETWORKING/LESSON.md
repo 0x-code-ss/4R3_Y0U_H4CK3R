@@ -1,4 +1,4 @@
-\# How Computers Talk
+# How Computers Talk
 
 
 
@@ -7,18 +7,17 @@
 * The model of TCP/IP is used for the whole process of data transferring over internet which include several layers . On the surface you can see it as large data broken into smaller chunks and then send over to the receiver end . Though breaking data into these smaller chunks and sending it involves many processes . This chunk of data is called packet
 
 
-
 \## Networking Overview Diagram
 
 
 
-!\[Client to server communication flow](./images/networking-diag.png)
+![Client to server communication flow](./images/networking-diag.png)
 
 
 When you type [https://example.com](https://example.com), your computer first asks a DNS server for the website's real IP address, then sends the traffic through your router and the internet to reach that server. Before asking for the page, your device and the server shake hands (TCP 3-way handshake) and lock the connection with encryption (TLS 1.3) so nobody can spy on it. Once it's secure, your browser sends an HTTP request, gets back a 200 OK response with the site's files, and displays the webpage on your screen.
 
 
-\## 1. IP (Internet Protocol) Addresses (IPv4 \& IPv6)
+## 1. IP (Internet Protocol) Addresses (IPv4 \& IPv6)
 
 
 
@@ -27,7 +26,7 @@ When you type [https://example.com](https://example.com), your computer first as
 
 
 
-\### What is IPv4 (Internet Protocol version 4)?
+### What is IPv4 (Internet Protocol version 4)?
 
 
 
@@ -49,7 +48,7 @@ IPv4 Addresses are set of numbers which can be divided into four octets in each 
 
 
 
-\### IPv6 (Internet Protocol version 6) :
+### IPv6 (Internet Protocol version 6) :
 
 
 
@@ -83,7 +82,7 @@ IPv4 Addresses are set of numbers which can be divided into four octets in each 
 
 
 
-\### Public vs. Private Addresses
+### Public vs. Private Addresses
 
 
 
@@ -105,7 +104,7 @@ IPv4 Addresses are set of numbers which can be divided into four octets in each 
 
 
 
-\### Command: `ip a`
+### Command: `ip a`
 
 
 
@@ -145,7 +144,7 @@ IPv4 Addresses are set of numbers which can be divided into four octets in each 
 
 
 
-\### What to focus on the output screen:-
+### What to focus on the output screen:-
 
 * \*\*lo (Loopback interface)\*\*: Your virtual self-test interface. It holds 127.0.0.1/8 and ::1/128 (scope host), plus a WSL2-specific 10.255.255.254/32 entry used for internal forwarding. Its MTU is 65536 because traffic never leaves the kernel. MTU - it is nothing but the largest packet size that a network interface can send in one single piece without breaking it up.
 
@@ -169,7 +168,7 @@ IPv4 Addresses are set of numbers which can be divided into four octets in each 
 
 
 
-\### Command: `ping -c 2 1.1.1.1`
+### Command: `ping -c 2 1.1.1.1`
 
 
 
@@ -213,7 +212,7 @@ rtt min/avg/max/mdev = 5.304/5.453/5.613/0.126 ms
 
 
 
-\## 2. Ports \& Transport Protocols (TCP vs. UDP)
+## 2. Ports \& Transport Protocols (TCP vs. UDP)
 
 
 
@@ -229,7 +228,7 @@ If a sever is a huge building , then a port is basically doors in that building 
 
 
 
-\### TCP vs. UDP
+### TCP vs. UDP
 
 * Once an IP address gets packets to the right machine, these protocols decide how data is packaged and delivered to the right application port. These are the 2 main Transport layer protocols.
 
@@ -258,7 +257,7 @@ If a sever is a huge building , then a port is basically doors in that building 
 
 
 
-\### Command: `ss -tulnp`
+### Command: `ss -tulnp`
 
 
 
@@ -292,7 +291,7 @@ tcp         LISTEN        0             1000                 10.255.255.254:53  
 
 
 
-\### What to focus on:
+### What to focus on:
 
 * Local-only exposure: Every entry binds to loopback (127.0.0.x, ::1) or WSL2's internal 10.255.255.254 address—nothing is exposed on 0.0.0.0 for external networks.
 
@@ -314,7 +313,7 @@ tcp         LISTEN        0             1000                 10.255.255.254:53  
 
 
 
-\## 3. DNS (How Names Become IPs)
+## 3. DNS (How Names Become IPs)
 
 
 
@@ -322,7 +321,7 @@ DNS is another protocol under TCP , Humans remember domain names like `example.c
 
 
 
-\### DNS Lookup Order
+### DNS Lookup Order
 
 When you type a URL into your browser, your computer checks in this order:
 
@@ -336,7 +335,7 @@ When you type a URL into your browser, your computer checks in this order:
 
 
 
-\### Common DNS Record Types
+### Common DNS Record Types
 
 | Record | Purpose |
 
@@ -352,7 +351,7 @@ When you type a URL into your browser, your computer checks in this order:
 
 
 
-\### Command: `dig example.com @1.1.1.1`
+### Command: `dig example.com @1.1.1.1`
 
 * When you visit a website in your web browser this all happens automatically, but we can also do it manually with a tool called dig
 * Dig allows us to manually query DNS servers of our choice for information about domains
@@ -405,7 +404,7 @@ example.com.            251     IN      A       104.20.23.154
 
 
 
-\### What to focus on:
+### What to focus on:
 
 \* \*\*`status: NOERROR`:\*\* The lookup succeeded with no DNS error codes.
 
@@ -421,7 +420,7 @@ example.com.            251     IN      A       104.20.23.154
 
 
 
-\## 4. HTTP \& HTTPS (How Web Requests Work)
+## 4. HTTP \& HTTPS (How Web Requests Work)
 
 
 
@@ -449,7 +448,7 @@ Once DNS returns an IP address, your browser or terminal connects to the server 
 
 
 
-\### Common HTTP Status Codes
+### Common HTTP Status Codes
 
 | Code | Meaning |
 
@@ -469,7 +468,7 @@ Once DNS returns an IP address, your browser or terminal connects to the server 
 
 
 
-\### Command: `curl -v https://example.com -o /dev/null`
+### Command: `curl -v https://example.com -o /dev/null`
 
 * curl in general is used to make HTTP request from given domain name to display the detailed connection along with the webpage html body.
 * The command curl -v https://example.com -o /dev/null makes an HTTP request to https://example.com, displays detailed connection and header logs, and discards the webpage body.
@@ -522,7 +521,7 @@ Once DNS returns an IP address, your browser or terminal connects to the server 
 
 
 
-\### What to focus on:
+### What to focus on:
 
 \* \*\*`Trying <IP>:443...` / `Connected`:\*\* Shows the TCP 3-way handshake connecting to port `443`. (SYN -> SYN-ACK -> ACK)
 
@@ -557,7 +556,7 @@ In practice, display filters (`dns`, `http`, `tls`, `tcp.port == 443`) cut throu
 
 
 
-\## 6. Practical Exercises
+## 6. Practical Exercises
 
 
 
@@ -583,7 +582,7 @@ In practice, display filters (`dns`, `http`, `tls`, `tcp.port == 443`) cut throu
 
 
 
-\## Mistakes I Made
+## Mistakes I Made
 
 
 
