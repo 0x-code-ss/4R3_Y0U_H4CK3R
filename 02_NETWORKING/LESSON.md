@@ -287,8 +287,6 @@ Once you pick a network interface (such as Wi-Fi, Ethernet, or loopback) and sta
  
 In practice, display filters (`dns`, `http`, `tls`, `tcp.port == 443`) cut through background noise, and features like **Follow Stream** (e.g., Follow HTTP/TCP Stream) let you reconstruct full conversations when investigating requests or troubleshooting failures.
  
-![Wireshark capture](02_NETWORKING/images/wireshark-capture.png)
- 
 - **Filter used:** `dns`
 - **Key takeaway:** Captured `194` DNS packets on Wi-Fi (`0%` dropped), showing `192.168.1.104` querying `192.168.1.1` over UDP/53 (e.g., source port `57455` on packet 99) and receiving `HTTPS`, `CNAME`, and `A` responses such as `216.239.32.3` and `142.250.193.131`.
  
